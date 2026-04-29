@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Economic & Market Briefing | เมษายน 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700;800&family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Sarabun', 'IBM Plex Sans Thai', sans-serif;
+            line-height: 1.7; color: #333; background-color: #F4F7FC;
+            padding: 20px; font-size: 15px;
+        }
+        .container {
+            max-width: 900px; margin: auto; background: #fff;
+            padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .color-bar {
+            display: flex; height: 5px;
+            margin: -30px -30px 24px -30px; border-radius: 8px 8px 0 0; overflow: hidden;
+        }
+        .color-bar span { flex: 1; }
+        .color-bar span:nth-child(1) { background: #1C3765; }
+        .color-bar span:nth-child(2) { background: #CD2036; }
+        .color-bar span:nth-child(3) { background: #377DFF; }
+        .color-bar span:nth-child(4) { background: #2DCA8C; }
+        .color-bar span:nth-child(5) { background: #FFBE3D; }
+        .color-bar span:nth-child(6) { background: #FF715B; }
+        h1 {
+            border-bottom: 2px solid #1C3765; color: #1C3765;
+            padding-bottom: 10px; text-align: center; font-size: 1.6em; font-weight: 800;
+        }
+        h2 {
+            color: #fff; padding: 10px 14px; border-radius: 4px;
+            font-size: 1.05em; font-weight: 700; margin-top: 32px;
+            font-family: 'Space Mono', monospace; letter-spacing: 1px;
+        }
+        h2.global    { background: #1C3765; }
+        h2.us        { background: #CD2036; }
+        h2.eu        { background: #1a4b8f; border-left: 5px solid #FFBE3D; }
+        h2.japan     { background: #FF715B; }
+        h2.china     { background: #2DCA8C; }
+        h2.asean     { background: #1aaa72; }
+        h2.other-em  { background: #377DFF; }
+        h2.corporate { background: #1C3765; border-left: 5px solid #FFBE3D; }
+        h3 {
+            color: #1C3765; border-bottom: 1px solid #ddd;
+            padding-bottom: 5px; margin-top: 20px; font-size: 1em; font-weight: 700;
+        }
+        h4 { color: #1C3765; font-size: 0.95em; font-weight: 700; margin-top: 16px; margin-bottom: 6px; }
+        .section {
+            margin-bottom: 20px; padding: 15px; border-left: 5px solid #ddd;
+        }
+        .section.global    { border-left-color: #1C3765; background: #f8fafd; border-radius: 0 4px 4px 0; }
+        .section.us        { border-left-color: #CD2036; }
+        .section.eu        { border-left-color: #FFBE3D; }
+        .section.japan     { border-left-color: #FF715B; }
+        .section.china     { border-left-color: #2DCA8C; }
+        .section.asean     { border-left-color: #1aaa72; }
+        .section.other-em  { border-left-color: #377DFF; }
+        .section.corporate { border-left-color: #1C3765; }
+        .sentiment {
+            display: inline-block; padding: 4px 12px; border-radius: 20px;
+            font-weight: 700; font-size: 0.8em; margin-top: 10px;
+            font-family: 'Space Mono', monospace; letter-spacing: 0.5px;
+        }
+        .positive { background-color: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+        .negative { background-color: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+        .neutral  { background-color: #e2e3e5; color: #383d41; border: 1px solid #d6d8db; }
+        .mixed    { background-color: #fff3cd; color: #856404; border: 1px solid #ffeeba; }
+        .content {
+            margin-top: 10px; text-align: justify;
+            font-size: 14.5px; line-height: 1.85; color: #3a4a60;
+        }
+        .bullet-list {
+            margin: 10px 0 0 0; padding-left: 20px;
+            color: #3a4a60; font-size: 14.5px; line-height: 1.85;
+        }
+        .bullet-list li { margin-bottom: 6px; }
+        .key-box { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+        .key-item {
+            flex: 1; min-width: 200px; background: #F4F7FC;
+            border-radius: 6px; padding: 12px 14px; border-top: 3px solid;
+            font-size: 13.5px; color: #3a4a60; line-height: 1.7;
+        }
+        .key-item strong {
+            color: #1C3765; display: block; margin-bottom: 4px;
+            font-size: 12px; font-family: 'Space Mono', monospace;
+            letter-spacing: 0.5px; text-transform: uppercase;
+        }
+        .key-item:nth-child(1) { border-color: #CD2036; }
+        .key-item:nth-child(2) { border-color: #377DFF; }
+        .key-item:nth-child(3) { border-color: #FFBE3D; }
+        .key-item:nth-child(4) { border-color: #2DCA8C; }
+        .country-block { margin-top: 14px; border: 1px solid #e8ecf2; border-radius: 6px; overflow: hidden; }
+        .country-title {
+            background: #EEF2F9; padding: 7px 14px; font-weight: 700;
+            font-size: 13.5px; color: #1C3765; border-bottom: 1px solid #dde4ef;
+        }
+        .country-body { padding: 10px 14px; }
+        .country-body .bullet-list { margin-top: 4px; }
+        .corp-block { margin-top: 14px; border: 1px solid #e8ecf2; border-radius: 6px; overflow: hidden; }
+        .corp-title {
+            background: #1C3765; color: #fff; padding: 7px 14px;
+            font-weight: 700; font-size: 13px;
+            font-family: 'Space Mono', monospace; letter-spacing: 0.3px;
+        }
+        .corp-body { padding: 10px 14px; font-size: 14px; color: #3a4a60; line-height: 1.8; }
+        .badge {
+            display: inline-block; font-size: 11px; font-weight: 700;
+            padding: 3px 10px; border-radius: 20px; font-family: 'Space Mono', monospace;
+        }
+        .badge-neg   { background: #f8d7da; color: #721c24; }
+        .badge-neu   { background: #e2e3e5; color: #383d41; }
+        .badge-pos   { background: #d4edda; color: #155724; }
+        .badge-mixed { background: #fff3cd; color: #856404; }
+        .footer {
+            margin-top: 40px; font-size: 0.8em; text-align: center; color: #777;
+            border-top: 1px solid #eee; padding-top: 20px; font-family: 'Space Mono', monospace;
+        }
+        .pdf-bar {
+            position: sticky; top: 16px; z-index: 100; display: flex;
+            justify-content: flex-end; margin: -10px -30px 20px -30px;
+            padding: 10px 20px; pointer-events: none;
+        }
+        .btn-pdf {
+            pointer-events: all; display: inline-flex; align-items: center; gap: 8px;
+            background: #1C3765; color: #fff; border: none; padding: 10px 20px;
+            border-radius: 6px; font-family: 'Space Mono', monospace; font-size: 12px;
+            font-weight: 700; letter-spacing: 1px; cursor: pointer;
+            box-shadow: 0 3px 14px rgba(28,55,101,0.35);
+            transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+            text-transform: uppercase;
+        }
+        .btn-pdf:hover { background: #CD2036; transform: translateY(-1px); box-shadow: 0 6px 20px rgba(205,32,54,0.35); }
+        .btn-pdf:active { transform: translateY(0); }
+        .btn-pdf svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+        @page { margin: 12mm 14mm; size: A4; }
+        @media print {
+            body { background: #fff; padding: 0; font-size: 12.5px; orphans: 3; widows: 3; }
+            .container { box-shadow: none; border-radius: 0; padding: 16px 24px; max-width: 100%; }
+            .pdf-bar { display: none !important; }
+            * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+            .color-bar { margin: -16px -24px 20px -24px; }
+            h2 { break-after: avoid; page-break-after: avoid; }
+            h3, h4 { break-after: avoid; break-inside: avoid; page-break-after: avoid; }
+            .section, .country-block, .corp-block, .key-box { break-inside: avoid; page-break-inside: avoid; }
+            .content { orphans: 3; widows: 3; }
+            h2.us        { break-before: page; page-break-before: always; }
+            h2.eu        { break-before: page; page-break-before: always; }
+            h2.japan     { break-before: page; page-break-before: always; }
+            h2.china     { break-before: page; page-break-before: always; }
+            h2.asean     { break-before: page; page-break-before: always; }
+            h2.other-em  { break-before: page; page-break-before: always; }
+            h2.corporate { break-before: page; page-break-before: always; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <div class="pdf-bar">
+        <button class="btn-pdf" onclick="generatePDF()">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+            Export PDF
+        </button>
+    </div>
+
+    <div class="color-bar"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+    <h1>Global Economic &amp; Market Briefing</h1>
+    <p style="text-align:center; font-weight:600; color:#1C3765; margin-top:-6px; margin-bottom:20px;">เมษายน 2026</p>
+
+    <!-- ══ GLOBAL OVERVIEW ══ -->
+    <h2 class="global">🌐 GLOBAL OVERVIEW</h2>
+    <div class="section global">
+        <div class="key-box">
+            <div class="key-item">
+                <strong>🔴 ภูมิรัฐศาสตร์</strong>
+                สงครามสหรัฐฯ–อิหร่านผันผวน หยุดยิงชั่วคราวผ่านปากีสถาน (8 เม.ย.) ก่อนล้มเหลว ช่องแคบฮอร์มุซถูกปิดกั้น สหรัฐฯ เตรียมยืดเวลาปิดกั้นอิหร่าน (29 เม.ย.)
+            </div>
+            <div class="key-item">
+                <strong>🔵 ตลาดหุ้น</strong>
+                S&amp;P 500 ปรับขึ้นเกือบ 10% จากสิ้น มี.ค. หนุนโดย Magnificent Seven และ Semi ก่อนเผชิญแรงเทขายช่วงปลายเดือนหลัง OpenAI ทำยอดขายพลาดเป้า (29 เม.ย.)
+            </div>
+            <div class="key-item">
+                <strong>🟡 พันธบัตร</strong>
+                อัตราผลตอบแทน UST 10Y ทรงตัวใกล้ระดับ 4.40% ท่ามกลางความกังวลเงินเฟ้อพลังงาน ธนาคารกลางหลักลดความคาดหวังการตัดดอกเบี้ย (20 เม.ย.)
+            </div>
+            <div class="key-item">
+                <strong>🟢 น้ำมัน / ดอลลาร์</strong>
+                Brent พุ่งแตะ 111.66 ดอลลาร์ฯ/บาร์เรล (29 เม.ย.) DXY แข็งค่าสู่ระดับ 98.64 ในฐานะ Safe Haven ขณะ UAE เตรียมถอนตัวจาก OPEC เพื่อเพิ่มกำลังผลิต
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ US ══ -->
+    <h2 class="us">🇺🇸 UNITED STATES</h2>
+    <div class="section us">
+        <span class="sentiment mixed">⬤ MIXED / VOLATILE</span>
+
+        <h4>ตลาดหุ้น</h4>
+        <div class="content">
+            ตลาดหุ้นสหรัฐฯ ทำสถิติปรับขึ้นยาวนานที่สุดนับตั้งแต่ปี 2019 โดยดัชนี S&amp;P 500 ได้รับแรงหนุนจากผลประกอบการไตรมาสแรกของบริษัทจดทะเบียนที่เกือบ <strong>80% รายงานกำไรสูงกว่าคาด</strong> (23 เม.ย.) รวมถึงหุ้นกลุ่มเซมิคอนดักเตอร์ (SOX) ที่พุ่งขึ้น <strong>47% ในรอบ 18 วัน</strong> (28 เม.ย.) อย่างไรก็ดี ตลาดปรับฐานลงช่วงปลายเดือนนำโดยหุ้น AI หลัง OpenAI ทำยอดขายพลาดเป้า (29 เม.ย.)
+        </div>
+
+        <h4>ตลาดพันธบัตร</h4>
+        <div class="content">
+            อัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐฯ อายุ 10 ปี ขยับเข้าใกล้ระดับ <strong>4.40%</strong> (29 เม.ย.) สะท้อนความกังวลต่อแนวโน้มเงินเฟ้อ ขณะที่ GDP ไตรมาส 4/2025 ขยายตัวชะลอลง <strong>0.5% QoQ SAAR</strong> (vs. 2nd est. 0.7%) (9 เม.ย.) ปริมาณการประมูลพันธบัตรที่มหาศาลส่งผลให้ส่วนต่างอายุ 2 ปีและ 10 ปี กว้างขึ้นสู่ระดับ <strong>51.6 bps</strong> (28 เม.ย.)
+        </div>
+
+        <h4>ค่าเงิน &amp; เศรษฐกิจ</h4>
+        <div class="content">
+            ดัชนี DXY เคยร่วงลงยาวนานที่สุดนับตั้งแต่ธ.ค. 2006 ท่ามกลางกระแส Risk-on (16 เม.ย.) ก่อนจะกลับมาแข็งค่าสู่ระดับ <strong>98.64</strong> (29 เม.ย.) ขณะที่ยอดค้าปลีก (Retail Sales) เดือน มี.ค. ขยายตัวแข็งแกร่ง <strong>1.7% MoM</strong> (vs. prev. 0.7%) (22 เม.ย.) สวนทางกับดัชนีความเชื่อมั่นผู้บริโภค (UMich) เดือน เม.ย. ที่ร่วงลงต่ำสุดเป็นประวัติการณ์ที่ <strong>49.8</strong> ควบคู่กับการคาดการณ์เงินเฟ้อระยะ 1 ปีที่ <strong>4.7%</strong> (vs. prev. 3.8%) (24 เม.ย.)
+        </div>
+    </div>
+
+    <!-- ══ EU ══ -->
+    <h2 class="eu">🇪🇺 EUROPE</h2>
+    <div class="section eu">
+        <span class="sentiment negative">⬤ NEGATIVE</span>
+
+        <h4>ตลาดหุ้น</h4>
+        <div class="content">
+            ดัชนีหุ้นยุโรปเผชิญแรงกดดันและมีความเปราะบางสูงเนื่องจากการพึ่งพาพลังงานนำเข้า โดยดัชนีกลุ่มสินค้าหรูหรา <strong>ทำผลงานรายไตรมาสย่ำแย่ที่สุดนับตั้งแต่ปี 2008</strong> ท่ามกลางอุปสงค์ในจีนที่หดตัว (8 เม.ย.) ตลาดยังมีจังหวะปรับฟื้นตัวได้บ้างในช่วงที่มีความหวังเรื่องข้อตกลงหยุดยิง (16 เม.ย.)
+        </div>
+
+        <h4>ตลาดพันธบัตร</h4>
+        <div class="content">
+            อัตราผลตอบแทนพันธบัตรรัฐบาลเยอรมนีอายุ 10 ปี ทรงตัวเหนือระดับ <strong>3%</strong> อย่างต่อเนื่อง (20 เม.ย.) ท่ามกลางดัชนีคาดการณ์เงินเฟ้อระยะ 1 ปีของยุโรปที่พุ่งขึ้นสู่ระดับ 4% ส่งผลให้ตลาดประเมินว่า ECB อาจต้องปรับขึ้นดอกเบี้ยรวมถึง <strong>70 bps</strong> ภายในสิ้นปีนี้ (29 เม.ย.)
+        </div>
+
+        <h4>อังกฤษ &amp; PMI ยูโรโซน</h4>
+        <div class="content">
+            อัตราผลตอบแทนพันธบัตรรัฐบาลอังกฤษ (Gilts) อายุ 30 ปีพุ่งขึ้นกว่า <strong>60 bps</strong> ท่ามกลางกระแสกดดันให้นายกรัฐมนตรี Keir Starmer ลาออก (29 เม.ย.) ด้านเศรษฐกิจ ดัชนี S&amp;P Global Eurozone Composite PMI เดือน เม.ย. หดตัวรุนแรงสู่ระดับ <strong>48.6</strong> (vs. prev. 50.7) จากต้นทุนพลังงานในภาคบริการ (22 เม.ย.)
+        </div>
+    </div>
+
+    <!-- ══ JAPAN ══ -->
+    <h2 class="japan">🇯🇵 JAPAN</h2>
+    <div class="section japan">
+        <span class="sentiment mixed">⬤ MIXED</span>
+
+        <h4>ตลาดหุ้น</h4>
+        <div class="content">
+            ดัชนี Nikkei 225 สามารถปรับขึ้นทำสถิติสูงสุดใหม่ <strong>ทะลุระดับ 60,000 จุดเป็นครั้งแรก</strong> จากเม็ดเงินลงทุนต่างชาติที่ไหลเข้าอย่างแข็งแกร่ง (24 เม.ย.) อย่างไรก็ตาม หุ้นกลุ่มการเงินใน Topix เผชิญแรงเทขายหลายวันติดต่อกัน เนื่องจากตลาดลดความคาดหวังต่อการเร่งขึ้นดอกเบี้ยของ BoJ (20 เม.ย.)
+        </div>
+
+        <h4>ตลาดพันธบัตร</h4>
+        <div class="content">
+            อัตราผลตอบแทน JGB อายุ 10 ปี พุ่งแตะ <strong>2.49%</strong> ทำสถิติสูงสุดนับตั้งแต่ปี 1997 (16 เม.ย.) สอดคล้องกับ Core CPI เดือน มี.ค. ที่เร่งตัวขึ้น <strong>1.8% YoY</strong> (vs. prev. 1.6%) (22 เม.ย.) ขณะที่ BoJ มีมติ <strong>6-3</strong> ให้คงอัตราดอกเบี้ยที่ 0.75% พร้อมปรับเพิ่มคาดการณ์เงินเฟ้อ (Core CPI) ปี 2026 สู่ <strong>2.8%</strong> (vs. prev. 1.9%) (29 เม.ย.)
+        </div>
+
+        <h4>ค่าเงินเยน</h4>
+        <div class="content">
+            เงินเยนเผชิญแรงกดดันให้อ่อนค่าอย่างหนักตลอดทั้งเดือน เคลื่อนไหวบริเวณ <strong>159–160 เยนต่อดอลลาร์ฯ</strong> ท่ามกลางส่วนต่างดอกเบี้ยที่กว้าง แม้รัฐมนตรีคลังญี่ปุ่นจะขู่แทรกแซงค่าเงิน (24 เม.ย.) แต่ท่าทีแบ่งรับแบ่งสู้ของ BoJ ทำให้เยนถูกใช้เป็น <strong>Funding Currency</strong> สำหรับการทำ Carry Trade (29 เม.ย.)
+        </div>
+    </div>
+
+    <!-- ══ CHINA ══ -->
+    <h2 class="china">🇨🇳 CHINA &amp; HONG KONG</h2>
+    <div class="section china">
+        <span class="sentiment positive">⬤ POSITIVE (Relative)</span>
+
+        <h4>ตลาดหุ้น</h4>
+        <div class="content">
+            ดัชนี CSI 300 ฟื้นตัวแตะระดับสูงสุดนับตั้งแต่ ม.ค. 2022 รับอานิสงส์จากหุ้นกลุ่ม AI และการฟื้นตัวของเศรษฐกิจ (22 เม.ย.) ขณะที่ดัชนี Hang Seng Tech ฮ่องกง ได้รับแรงหนุนจากโมเดล AI ใหม่ของ DeepSeek (28 เม.ย.) แม้ในช่วงปลายเดือนจะถูกกดดันจาก IPO มูลค่า <strong>5 พันล้านดอลลาร์ฯ ของ CATL</strong> (29 เม.ย.)
+        </div>
+
+        <h4>เศรษฐกิจ &amp; นโยบาย</h4>
+        <div class="content">
+            GDP ไตรมาส 1 ขยายตัว <strong>5.0% YoY</strong> (vs. prev. 4.5%) แม้ยอดค้าปลีกเดือน มี.ค. จะชะลอลงสู่ 1.7% YoY (vs. prev. 2.8%) (16 เม.ย.) ในเชิงนโยบาย รัฐบาลจีน<strong>สั่งระงับ Meta</strong> ไม่ให้เข้าซื้อกิจการ AI สตาร์ทอัพ Manus มูลค่า 2 พันล้านดอลลาร์ฯ เพื่อความมั่นคงของชาติ พร้อมเดินหน้า<strong>ซื้อทองคำสะสมเป็นเดือนที่ 17</strong> ติดต่อกัน (8 เม.ย.)
+        </div>
+    </div>
+
+    <!-- ══ ASEAN ══ -->
+    <h2 class="asean">🌏 ASEAN</h2>
+    <div class="section asean">
+        <span class="sentiment negative">⬤ NEGATIVE (Energy Pressure)</span>
+
+        <div class="country-block">
+            <div class="country-title">🇹🇭 ไทย (Thailand)</div>
+            <div class="country-body">
+                <ul class="bullet-list">
+                    <li>รัฐบาลอนุมัติ<strong>คงค่าไฟฟ้า 200 หน่วยแรกไม่เกิน 3 บาทต่อหน่วย</strong> (29 เม.ย.) พร้อมเดินหน้าเจรจาดึงสิงคโปร์ร่วมลงทุนโครงการแลนด์บริดจ์มูลค่า <strong>3.097 หมื่นล้านดอลลาร์ฯ</strong> (28 เม.ย.)</li>
+                    <li><strong>Moody's ปรับ Outlook เป็น "Stable"</strong> (คงอันดับ Baa1) จากความแข็งแกร่งของทุนสำรองและเสถียรภาพการเมือง รัฐบาลเตรียมฟื้นโครงการ "คนละครึ่งพลัส" พร้อมคง VAT 7% ถึง ก.ย. 2027 (22 เม.ย.)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="country-block">
+            <div class="country-title">🇮🇩 อินโดนีเซีย (Indonesia)</div>
+            <div class="country-body">
+                <ul class="bullet-list">
+                    <li>รัฐบาลเตรียม<strong>ยุติการนำเข้าน้ำมันดีเซลภายใน ก.ค. 2026</strong> และเร่งผลักดันนโยบายไบโอดีเซล B50 (20 เม.ย.) ขณะที่ประชาชนเผชิญเงินเฟ้อจากการปรับขึ้นราคาก๊าซ LPG ถึง <strong>18.75%</strong> (21 เม.ย.)</li>
+                    <li>Bank Indonesia (BI) <strong>คงดอกเบี้ยที่ 4.75%</strong> พร้อมเพิ่มความเข้มงวดในการแทรกแซงตลาดเพื่อพยุงค่าเงินรูเปียห์ (28 เม.ย.) และเริ่มส่งออกปุ๋ยยูเรีย <strong>2.5 แสนตัน</strong> ให้ออสเตรเลีย (22 เม.ย.)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="country-block">
+            <div class="country-title">🇵🇭 ฟิลิปปินส์ (Philippines)</div>
+            <div class="country-body">
+                <ul class="bullet-list">
+                    <li>ธนาคารกลาง (BSP) ต้อง<strong>ปรับขึ้นดอกเบี้ยสู่ระดับ 4.50%</strong> เพื่อลดผลกระทบต่อเนื่อง (Second-round Effects) จากราคาพลังงานและปุ๋ย (24 เม.ย.) ท่ามกลางการถูก<strong>Fitch ปรับ Outlook ลงเป็น "Negative"</strong> (21 เม.ย.)</li>
+                    <li>DBM สั่งให้หน่วยงานรัฐ<strong>ลดการใช้จ่าย MOOE ลงอย่างน้อย 20%</strong> (24 เม.ย.) พร้อมเร่งนำเข้าก๊าซ LPG จากสหรัฐฯ และประธานาธิบดี Marcos ประกาศ<strong>"ภาวะฉุกเฉินด้านพลังงานระดับชาติ"</strong> อัดฉีดงบ 2 หมื่นล้านเปโซให้ PNOC</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="country-block">
+            <div class="country-title">🇲🇾 มาเลเซีย (Malaysia)</div>
+            <div class="country-body">
+                <ul class="bullet-list">
+                    <li>มาเลเซีย<strong>ระงับแผน Carbon Tax</strong> ในอุตสาหกรรมพลังงานและเหล็กกล้าเพื่อลดภาระต้นทุนธุรกิจ (24 เม.ย.) พร้อมพิจารณาให้ PETRONAS<strong>เจรจาซื้อน้ำมันจากรัสเซีย</strong> เพื่อรับประกันปริมาณสำรอง (20 เม.ย.)</li>
+                    <li>ยอดส่งออกน้ำมันปาล์ม 20 วันแรกของ เม.ย. <strong>หดตัว -25.81% MoM</strong> (21 เม.ย.) บีบให้รัฐบาลเร่งรัดการลงนาม <strong>FTA กับสหภาพยุโรป</strong> (28 เม.ย.)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="country-block">
+            <div class="country-title">🇸🇬 สิงคโปร์ (Singapore)</div>
+            <div class="country-body">
+                <ul class="bullet-list">
+                    <li>รัฐบาลอัดฉีดแพ็กเกจมูลค่าเกือบ <strong>1 พันล้านดอลลาร์ฯ</strong> รวมถึงแจกเงินสด 200 ดอลลาร์ฯ ให้ประชาชน (7 เม.ย.) เพื่อบรรเทาภาระจากวิกฤตพลังงาน โดยนายจ้างถึง <strong>96%</strong> เผชิญต้นทุนที่สูงขึ้นจนต้องระงับการจ้างงาน (21 เม.ย.)</li>
+                    <li>ธนาคารกลาง (MAS) <strong>ปรับเพิ่มความชันของกรอบนโยบายการเงิน</strong> เพื่อสกัดเงินเฟ้อนำเข้า ส่งผลให้ดอลลาร์สิงคโปร์แข็งแกร่ง (22 เม.ย.) ขณะที่ราคาแฟลต HDB ไตรมาส 1/2026 ลดลง <strong>-0.1% QoQ</strong> ครั้งแรกนับตั้งแต่ Q2/2019 (1 เม.ย.)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="country-block">
+            <div class="country-title">🇻🇳 เวียดนาม (Vietnam)</div>
+            <div class="country-body">
+                <ul class="bullet-list">
+                    <li>รัฐสภาเลือก<strong>To Lam ดำรงตำแหน่งประธานาธิบดีควบเลขาธิการพรรค</strong>คอมมิวนิสต์ (7 เม.ย.) ขณะที่โครงการสนามบิน Long Thanh เสี่ยงล่าช้าจากต้นทุนพลังงานที่ปรับขึ้นสูงสุดถึง 25% (21 เม.ย.)</li>
+                    <li>กระทรวงการคลังเตรียมแผน<strong>กู้ยืม 3.7 หมื่นล้านดอลลาร์ฯ</strong> เพื่ออุดช่องโหว่ขาดดุล (29 เม.ย.) และเร่งนำเข้าก๊าซ LNG ถึง <strong>2.76 แสนตันในเดือน เม.ย. ซึ่งเป็นสถิติสูงสุดรายเดือน</strong> (28 เม.ย.)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ OTHER EM ══ -->
+    <h2 class="other-em">🌍 OTHER ASIA &amp; EMERGING MARKETS</h2>
+    <div class="section other-em">
+        <span class="sentiment positive">⬤ POSITIVE (selective)</span>
+
+        <div class="country-block">
+            <div class="country-title">🇰🇷 เกาหลีใต้ (South Korea)</div>
+            <div class="country-body">
+                <ul class="bullet-list">
+                    <li>ดัชนี Kospi ทะยานทำสถิติสูงสุดใหม่ หนุนโดยกำไรรายไตรมาสที่เพิ่มขึ้น<strong>ถึง 5 เท่าของ SK Hynix</strong> ท่ามกลางกระแสลงทุนใน AI (22 เม.ย.) แม้ในช่วงต้นเดือนเงินวอนจะเคยอ่อนค่าแตะระดับ <strong>1,500 วอนต่อดอลลาร์ฯ</strong> (3 เม.ย.)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="country-block">
+            <div class="country-title">🇮🇳 อินเดีย (India)</div>
+            <div class="country-body">
+                <ul class="bullet-list">
+                    <li>RBI ออกกฎ<strong>จำกัดการทำสัญญา NDF</strong> เพื่อลดการเก็งกำไรค่าเงินรูปีท่ามกลางวิกฤตต้นทุนพลังงานและก๊าซขาดแคลน (7 เม.ย.) อย่างไรก็ดี ประเทศเพิ่งลงนาม<strong>FTA กับนิวซีแลนด์</strong> ซึ่งคาดว่าจะดึงดูดเม็ดเงินลงทุนในระยะยาว (28 เม.ย.)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="country-block">
+            <div class="country-title">🇹🇼 ไต้หวัน &amp; 🌎 ละตินอเมริกา</div>
+            <div class="country-body">
+                <ul class="bullet-list">
+                    <li>ดัชนี Taiex ทะยานขึ้นอย่างโดดเด่นจากหุ้นกลุ่มเซมิคอนดักเตอร์อย่าง TSMC และกระแสเงินทุนต่างชาติ (22 เม.ย.)</li>
+                    <li>ประเทศในภูมิภาคละตินอเมริกาที่เป็น<strong>ผู้ส่งออกน้ำมัน เช่น บราซิลและโคลอมเบีย</strong> กลายมาเป็น Safe Haven ที่สามารถต้านทานผลกระทบจากความขัดแย้งในตะวันออกกลางได้อย่างแข็งแกร่ง (7 เม.ย.)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ CORPORATE HIGHLIGHTS ══ -->
+    <h2 class="corporate">🏢 CORPORATE HIGHLIGHTS</h2>
+    <div class="section corporate">
+
+        <div class="corp-block">
+            <div class="corp-title">🛍️ ค้าปลีกและสินค้าอุปโภคบริโภค</div>
+            <div class="corp-body">
+                Nike และ LVMH เผชิญแรงเทขายจากยอดขายที่ลดลงในยุโรป ตะวันออกกลาง และจีน จากผลกระทบของสงครามและอุปสงค์ชะลอตัว ขณะที่ Lululemon เปลี่ยน CEO เพื่อฟื้นฟูยอดขาย สวนทางกับ <strong>Adidas</strong> ที่ได้กระแสบวกจากสถิติวิ่งมาราธอน และ <strong>Starbucks</strong> ที่รายงานยอดขายฟื้นตัวดีกว่าคาด
+            </div>
+        </div>
+
+        <div class="corp-block">
+            <div class="corp-title">🤖 เทคโนโลยี ปัญญาประดิษฐ์ และซอฟต์แวร์</div>
+            <div class="corp-body">
+                <strong>OpenAI</strong> ระดมทุนสำเร็จแต่มียอดขายพลาดเป้าจนต้องยุติข้อตกลงกับ Microsoft ขณะที่ <strong>Amazon ทุ่มลงทุนใน Anthropic 5 พันล้านดอลลาร์ฯ</strong> ด้าน Alibaba และ DeepSeek เร่งเปิดตัวโมเดล AI ใหม่ ท่ามกลางการที่ทางการจีนตรวจสอบและสั่งระงับดีลเข้าซื้อสตาร์ทอัพ AI ของ Meta เพื่อความมั่นคง
+            </div>
+        </div>
+
+        <div class="corp-block">
+            <div class="corp-title">💾 เซมิคอนดักเตอร์และฮาร์ดแวร์</div>
+            <div class="corp-body">
+                <strong>Samsung, SK Hynix และ Intel</strong> รายงานกำไรและยอดขายพุ่งสูงรับกระแส AI ขณะที่ TSMC และ ASML เผชิญความท้าทายด้านต้นทุนและการขยายกำลังการผลิต ด้าน Rapidus ของญี่ปุ่นรับเงินอุดหนุนมหาศาล ส่วน <strong>Apple เตรียมเปิดตัว iPhone จอพับและแว่นตา AI</strong> เพื่อแข่งขันในตลาด
+            </div>
+        </div>
+
+        <div class="corp-block">
+            <div class="corp-title">🚗 ยานยนต์ แบตเตอรี่ และชิ้นส่วน</div>
+            <div class="corp-body">
+                <strong>Tesla</strong> มียอดส่งมอบร่วงแต่กระแสเงินสดฟื้นตัว ด้าน Ford และ GM แบกต้นทุนมหาศาลจากการลดผลิต EV ขณะที่ <strong>BYD เร่งเจาะตลาดหรู</strong> และ <strong>CATL เตรียมระดมทุน IPO ครั้งใหญ่ในฮ่องกง</strong> ส่วน LG Energy เผชิญผลขาดทุนจนต้องเบนเข็มผลิตแบตเตอรี่สู่ระบบ ESS
+            </div>
+        </div>
+
+        <div class="corp-block">
+            <div class="corp-title">🏦 การเงิน การลงทุน และการจัดการสินทรัพย์</div>
+            <div class="corp-body">
+                กองทุน Private Credit ของ <strong>KKR, Blue Owl และ Carlyle ระงับการไถ่ถอน</strong>หลังนักลงทุนแห่ถอนเงิน สวนทางกับ <strong>JPMorgan ที่ทำรายได้เทรดดิ้งทุบสถิติ</strong> และ Visa ที่ทำกำไรทะลุเป้า ด้าน Orient Securities ของจีนเร่งแผนเข้าซื้อเพื่อควบรวมกิจการเป็นสถาบันการเงินขนาดใหญ่
+            </div>
+        </div>
+
+        <div class="corp-block">
+            <div class="corp-title">✈️ การบิน อวกาศ และอากาศยาน</div>
+            <div class="corp-body">
+                <strong>SpaceX ดันมูลค่าแตะล้านล้านดอลลาร์ฯ</strong> และเตรียม IPO ด้าน Boeing หุ้นพุ่งรับยอดส่งมอบที่แข็งแกร่ง ขณะที่ <strong>Delta Air Lines คาดต้องแบกรับต้นทุนเชื้อเพลิงจากสงครามอิหร่านกว่า 2 พันล้านดอลลาร์ฯ</strong> ส่วน Spirit Aviation เล็งเสนอขายหุ้นให้รัฐบาลสหรัฐฯ เพื่อพยุงกิจการ
+            </div>
+        </div>
+
+        <div class="corp-block">
+            <div class="corp-title">⛽ พลังงาน แร่ธาตุ และทรัพยากร</div>
+            <div class="corp-body">
+                <strong>Exxon Mobil และ Chevron รายงานกำลังการผลิต Q1 ลดลง -6%</strong> จากผลกระทบสงคราม ขณะที่ Whitehaven ของออสเตรเลียมียอดผลิตถ่านหินสูงกว่าคาด ด้าน Ecopetrol เผชิญแรงเทขายและถูกหั่นอันดับความน่าเชื่อถือหลังอดีต CEO ถูกปลดข้อหาใช้อำนาจมิชอบ
+            </div>
+        </div>
+
+        <div class="corp-block">
+            <div class="corp-title">💊 เวชภัณฑ์และเทคโนโลยีชีวภาพ</div>
+            <div class="corp-body">
+                <strong>Eli Lilly คว้าอนุมัติยาลดน้ำหนักแบบรับประทาน Foundayo จาก FDA</strong> เพื่อแข่งกับ Novo Nordisk ด้าน Neurocrine Biosciences ทุ่มเงิน <strong>2.9 พันล้านดอลลาร์ฯ</strong> ซื้อกิจการ Soleno Therapeutics สำหรับโรคหายาก ส่วน Novartis หุ้นร่วงหลังรายงานผลกำไร Q1 ย่ำแย่
+            </div>
+        </div>
+
+        <div class="corp-block">
+            <div class="corp-title">📺 สื่อ บันเทิง และโทรคมนาคม</div>
+            <div class="corp-body">
+                <strong>Netflix หุ้นร่วง</strong>หลังคาดการณ์ Q2 ชะลอและ Co-CEO ประกาศลงจากตำแหน่ง ด้าน AMC ยอดขายตั๋วพุ่งจากหนัง Super Mario ขณะที่ Polymarket โดนตรวจสอบเรื่องเดิมพันสงคราม ส่วน <strong>Verizon มียอดผู้ใช้งานเพิ่มขึ้น</strong>สะท้อนความสำเร็จในการฟื้นฟูส่วนแบ่งตลาด
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>Global Economic &amp; Market Briefing | เมษายน 2026 | BLS Template</p>
+    </div>
+</div>
+
+<script>
+    function generatePDF() {
+        const btn = document.querySelector('.btn-pdf');
+        btn.textContent = 'กำลังสร้าง PDF...';
+        btn.disabled = true;
+        setTimeout(() => {
+            window.print();
+            btn.innerHTML = `<svg viewBox="0 0 24 24" style="width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg> Export PDF`;
+            btn.disabled = false;
+        }, 100);
+    }
+</script>
+</body>
+</html>
